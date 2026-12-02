@@ -1,0 +1,6 @@
+/* Schriften lokal eingebunden (SIL Open Font License, siehe assets/fonts/OFL-*.txt) */
+@font-face { font-family: 'Cormorant Garamond'; src: url('fonts/cormorant-garamond.woff') format('woff'); font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('fonts/cormorant-garamond-italic.woff') format('woff'); font-weight: 300 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Nunito'; src: url('fonts/nunito.woff') format('woff'); font-weight: 200 1000; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Nunito'; src: url('fonts/nunito-italic.woff') format('woff'); font-weight: 200 1000; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Caveat'; src: url('fonts/caveat.woff') format('woff'); font-weight: 400 700; font-style: normal; font-display: swap; }
